@@ -1,7 +1,13 @@
 # Recovery rate
 
 From [Kelley et al. (2014)](https://doi.org/10.5194/gmd-7-2411-2014)
-NDVI/VDI recovery after fire events (0 = lowest point post-fire, 100 = 5 years pre-fire average)
+NDVI/VDI recovery after fire events
 ![Kelley et al. 2014](https://raw.githubusercontent.com/douglask3/savanna_fire_feedback_test/master/docs/rec.png) 
+* 0 = lowest point post-fire, 100 = 5 years pre-fire average
+* RS - sites dominated by reporting species before fire
+* OS- sites dominated by obligate/serotinous reseeders before fire
+* NR- sites dominated by species with no identifiable recovery strategy
+* LPX -NR: And LPJ-SPITFIRE model variant
+* LPX -NR: And LPJ-SPITFIRE model variant incorporating post-disturbance resprouting PFT
 
 Site locations in Table S3: [https://gmd.copernicus.org/articles/7/2411/2014/gmd-7-2411-2014-supplement.pdf](https://gmd.copernicus.org/articles/7/2411/2014/gmd-7-2411-2014-supplement.pdf)
