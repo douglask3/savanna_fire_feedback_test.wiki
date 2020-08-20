@@ -28,3 +28,4 @@ Site locations in Table S3: [https://gmd.copernicus.org/articles/7/2411/2014/gmd
 
 ![Trobit sites](https://github.com/douglask3/savanna_fire_feedback_test/blob/master/docs/trobit.png?raw=true)
 
+![VCF disagreement](https://github.com/douglask3/savanna_fire_feedback_test/blob/master/docs/VCF_maps-mask2.png?raw=true)
