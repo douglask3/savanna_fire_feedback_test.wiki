@@ -19,3 +19,10 @@ R = 1- 1/(1+p*t)
 ```
 
 Site locations in Table S3: [https://gmd.copernicus.org/articles/7/2411/2014/gmd-7-2411-2014-supplement.pdf](https://gmd.copernicus.org/articles/7/2411/2014/gmd-7-2411-2014-supplement.pdf)
+
+
+
+***
+
+![Trobit sites](https://github.com/douglask3/savanna_fire_feedback_test/blob/master/docs/trobit.png?raw=true)
+
