@@ -12,7 +12,7 @@ NDVI/VDI recovery ($R$) after fire events
 
 Compared using decay/recovery rate (_p_) after time (_t_) to fitted to _R_:
 ```math
-R = 1-e^(-p*t)
+R = 1-exp(-p*t)
 ```
 ```math
 R = 1- 1/(1+p*t)
