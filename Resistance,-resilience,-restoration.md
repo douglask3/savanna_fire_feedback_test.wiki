@@ -1,4 +1,4 @@
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;R(t)=\[GP_{slow}(0, k_1(t, t')) + GP_{slow}(0,k_2(t, t')) + GP_{per}(0, k_3(t, t')) + GP_{noise}(0, k_n(t, t'))\] \times (1 - exp(- p \times t) )" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
+
 
 # Recovery rate
 
@@ -19,6 +19,9 @@ R = 1-exp(-p*t)
 ```math
 R = 1- 1/(1+p*t)
 ```
+
+could replace with some Gaussia = process thing:
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;R(t)=\[GP_{slow}(0, k_1(t, t')) + GP_{slow}(0,k_2(t, t')) + GP_{per}(0, k_3(t, t')) + GP_{noise1}(0, k_{n1}(t, t'))\] \times (1 - exp(- p \times t) ) + GP_{noise2}(0, k_{n2}(t, t')" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
 
 Site locations in Table S3: [https://gmd.copernicus.org/articles/7/2411/2014/gmd-7-2411-2014-supplement.pdf](https://gmd.copernicus.org/articles/7/2411/2014/gmd-7-2411-2014-supplement.pdf)
 
