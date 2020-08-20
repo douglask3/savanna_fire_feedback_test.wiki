@@ -1,4 +1,4 @@
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;R(t)=GP_{slow}(0, k_1(t, t'))" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;R(t)=GP_{slow}(0, k_1(t, t')) + GP_{slow}(0,k_2(t, t')) + GP_{per}(0, k_3(t, t')) + GP_{noise}(0, k_n(t, t'))" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
 
 # Recovery rate
 
