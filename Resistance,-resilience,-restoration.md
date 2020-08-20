@@ -10,12 +10,12 @@ NDVI/VDI recovery ($R$) after fire events
 * LPX -NR: And LPJ-SPITFIRE model variant
 * LPX -NR: And LPJ-SPITFIRE model variant incorporating post-disturbance resprouting PFT
 
-Compared using decay/recovery rate ($p$) after time ($t$) to fitted to $R$:
+Compared using decay/recovery rate (_p_) after time (_t_) to fitted to _R_:
 ```math
 R = 1-e^(-p*t)
 ```
-
-$R = 1- 1/(1+p*t)$
-
+```math
+R = 1- 1/(1+p*t)
+```
 
 Site locations in Table S3: [https://gmd.copernicus.org/articles/7/2411/2014/gmd-7-2411-2014-supplement.pdf](https://gmd.copernicus.org/articles/7/2411/2014/gmd-7-2411-2014-supplement.pdf)
