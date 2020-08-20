@@ -11,8 +11,9 @@ NDVI/VDI recovery ($R$) after fire events
 * LPX -NR: And LPJ-SPITFIRE model variant incorporating post-disturbance resprouting PFT
 
 Compared using decay/recovery rate ($p$) after time ($t$) to fitted to $R$:
-
-$R = 1-e^(-p*t)$
+```math
+R = 1-e^(-p*t)
+```
 
 $R = 1- 1/(1+p*t)$
 
